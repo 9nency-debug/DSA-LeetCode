@@ -873,6 +873,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/9nency-debug/DSA-LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/9nency-debug/DSA-LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/9nency-debug/DSA-LeetCode/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/9nency-debug/DSA-LeetCode/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/9nency-debug/DSA-LeetCode/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/9nency-debug/DSA-LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/9nency-debug/DSA-LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1420,4 +1421,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/9nency-debug/DSA-LeetCode/tree/master/0204-count-primes) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/9nency-debug/DSA-LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
